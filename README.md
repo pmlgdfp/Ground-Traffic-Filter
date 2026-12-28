@@ -2,13 +2,15 @@
 
 Aircraft on the ground do not show on the radar.
 
-**English** · [Português](README.pt.md) · [Download](download) · [Manual in PDF](manual/Ground-Traffic-Filter-Manual-EN.pdf)
+**English** · [Português](README.pt.md) · [Download](https://github.com/pmlgdfp/Ground-Traffic-Filter/releases/latest) · [Manual in PDF](manual/Ground-Traffic-Filter-Manual-EN.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/Ground-Traffic-Filter/total?label=downloads)
 
 ![Ground Traffic Filter](images/ground-filter.png)
 
 ## Install and use, in short
 
-1. Download [`Ground-Traffic-Filter-Quick.exe`](download/Ground-Traffic-Filter-Quick.exe?raw=true), close EuroScope and double-click it. It installs everything by itself.
+1. Download [`Ground-Traffic-Filter-Quick.exe`](https://github.com/pmlgdfp/Ground-Traffic-Filter/releases/latest/download/Ground-Traffic-Filter-Quick.exe), close EuroScope and double-click it. It installs everything by itself.
 2. Open EuroScope: it is already on.
 3. The first time, wait until it says **Ground Traffic Filter ready**, close and open it again. The aircraft on the ground no longer show on the radar.
 
@@ -33,14 +35,14 @@ There is also the normal installer, the `.zip` and the single files: see [Instal
 
 ### What there is to download
 
-Everything is on the project page, in the folder [`download`](download). Choose **one** of these files:
+Everything is on the project page, in [Releases](https://github.com/pmlgdfp/Ground-Traffic-Filter/releases/latest). Choose **one** of these files:
 
 | File | What it is for |
 |---|---|
-| [`Ground-Traffic-Filter-Quick.exe`](download/Ground-Traffic-Filter-Quick.exe?raw=true) | Quick. Double-click it and it is done: it finds EuroScope, installs the tool and switches it on. Double-click it again to take it out. |
-| [`Ground-Traffic-Filter-Setup.exe`](download/Ground-Traffic-Filter-Setup.exe?raw=true) | Normal. Installer where you choose the folder. |
-| [`Ground-Traffic-Filter.zip`](download/Ground-Traffic-Filter.zip?raw=true) | The plug-in, this manual and the licences, to copy by hand. |
-| [`Ground-Traffic-Filter.dll`](download/Ground-Traffic-Filter.dll?raw=true) | Only the plug-in. |
+| [`Ground-Traffic-Filter-Quick.exe`](https://github.com/pmlgdfp/Ground-Traffic-Filter/releases/latest/download/Ground-Traffic-Filter-Quick.exe) | Quick. Double-click it and it is done: it finds EuroScope, installs the tool and switches it on. Double-click it again to take it out. |
+| [`Ground-Traffic-Filter-Setup.exe`](https://github.com/pmlgdfp/Ground-Traffic-Filter/releases/latest/download/Ground-Traffic-Filter-Setup.exe) | Normal. Installer where you choose the folder. |
+| [`Ground-Traffic-Filter.zip`](https://github.com/pmlgdfp/Ground-Traffic-Filter/releases/latest/download/Ground-Traffic-Filter.zip) | The plug-in, this manual and the licences, to copy by hand. |
+| [`Ground-Traffic-Filter.dll`](https://github.com/pmlgdfp/Ground-Traffic-Filter/releases/latest/download/Ground-Traffic-Filter.dll) | Only the plug-in. |
 
 ### The quick way
 
