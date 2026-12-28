@@ -1,2 +1,6 @@
 block GROUND-TRAFFIC-FILTER
 ese
+lines TopSky.dll TopSkySettingsLocal.txt
+System_FPASD=0
+end
+swap General*.txt m_ShowSimulatedData:1 => m_ShowSimulatedData:0

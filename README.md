@@ -63,6 +63,17 @@ Everything is on the project page, in the folder [`download`](download). Choose 
 1. Close EuroScope.
 2. Copy **Ground-Traffic-Filter.dll** to the **Plugins** folder of the package of your vACC. Do not rename the file: the name tells the plug-in which part to switch on.
 
+### Lines of the settings
+
+Only by hand. The quick way and the installer already add them.
+
+This way TopSky and EuroScope no longer draw aircraft from the flight plan alone, which appeared at the airport before take-off.
+
+| File | Where | What to type |
+|---|---|---|
+| `TopSkySettingsLocal.txt` (TopSky folder) | At the top | `System_FPASD=0` |
+| `General_TopSky.txt` (Settings folder) | Change the existing line | `m_ShowSimulatedData:0` |
+
 ### Loading the plug-in in EuroScope
 
 Only for the normal way and by hand. The quick way already does this.
